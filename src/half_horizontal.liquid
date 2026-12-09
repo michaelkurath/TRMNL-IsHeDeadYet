@@ -7,15 +7,15 @@
     <div class="divider"></div>
 
     <div class="flex flex--col flex--center-y gap--1 lg:gap--2 grow p--2 lg:p--3">
-      <span class="label label--outline label--xsmall lg:label--small">{{ case_state }}</span>
+      <span class="label label--outline label--small">{{ case_state }}</span>
       <div class="w--full value lg:value--xlarge" data-value-fit="true" data-value-fit-max-height="72">
         <span>{{ headline | default: 'Unable to confirm.' }}</span>
       </div>
-      <div class="hidden lg:visible description description--small lg:description--large">
+      <div class="hidden lg:visible description description--base lg:description--large">
         <span>{{ subheadline | default: 'Status check unavailable.' }}</span>
       </div>
       <div class="hidden lg:visible divider"></div>
-      <div class="hidden lg:visible description description--small font--bold">
+      <div class="hidden lg:visible description description--base font--bold">
         <span>{{ footer | default: 'No evidence available.' }}</span>
       </div>
     </div>
@@ -23,16 +23,16 @@
     <div class="divider"></div>
     <div class="grid grid--cols-3">
       <div class="p--2">
-        <span class="label label--xsmall">MORTALITY FILE</span>
-        <span class="description description--xsmall font--bold">{{ status_label }}</span>
+        <span class="label label--small">MORTALITY FILE</span>
+        <span class="description description--base font--bold">{{ status_label }}</span>
       </div>
       <div class="border--v-black p--2">
-        <span class="label label--xsmall">OBITUARY</span>
-        <span class="description description--xsmall font--bold">{{ obituary_state }}</span>
+        <span class="label label--small">OBITUARY</span>
+        <span class="description description--base font--bold">{{ obituary_state }}</span>
       </div>
       <div class="border--v-black p--2">
-        <span class="label label--xsmall">COFFIN</span>
-        <span class="description description--xsmall font--bold">{{ coffin_state }}</span>
+        <span class="label label--small">COFFIN</span>
+        <span class="description description--base font--bold">{{ coffin_state }}</span>
       </div>
     </div>
   </div>

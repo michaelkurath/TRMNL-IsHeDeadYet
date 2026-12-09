@@ -7,15 +7,15 @@
     <div class="divider"></div>
 
     <div class="flex flex--col flex--center-y gap--2 lg:gap--4 grow p--3 lg:p--5">
-      <span class="label label--outline label--xsmall lg:label--small">{{ case_state }}</span>
+      <span class="label label--outline label--small">{{ case_state }}</span>
       <div class="w--full value value--large" data-value-fit="true" data-value-fit-max-height="142">
         <span>{{ headline | default: 'Unable to confirm.' }}</span>
       </div>
-      <div class="description description--small lg:description--xlarge">
+      <div class="description description--base lg:description--xlarge">
         <span>{{ subheadline | default: 'Status check unavailable.' }}</span>
       </div>
       <div class="divider"></div>
-      <div class="description description--xsmall lg:description--base font--bold">
+      <div class="description description--base font--bold">
         <span>{{ footer | default: 'No evidence available.' }}</span>
       </div>
     </div>
@@ -23,12 +23,12 @@
     <div class="divider"></div>
     <div class="grid grid--cols-2">
       <div class="p--2 lg:p--3">
-        <span class="label label--xsmall">OBITUARY</span>
-        <span class="description description--xsmall lg:description--small font--bold">{{ obituary_state }}</span>
+        <span class="label label--small">OBITUARY</span>
+        <span class="description description--base font--bold">{{ obituary_state }}</span>
       </div>
       <div class="border--v-black p--2 lg:p--3">
-        <span class="label label--xsmall">COFFIN</span>
-        <span class="description description--xsmall lg:description--small font--bold">{{ coffin_state }}</span>
+        <span class="label label--small">COFFIN</span>
+        <span class="description description--base font--bold">{{ coffin_state }}</span>
       </div>
     </div>
   </div>
