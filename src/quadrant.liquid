@@ -7,11 +7,11 @@
     <div class="divider"></div>
 
     <div class="flex flex--col flex--center-y gap--1 lg:gap--2 grow p--2 lg:p--3">
-      <span class="label label--outline label--xsmall">{{ case_state }}</span>
+      <span class="label label--outline label--small">{{ case_state }}</span>
       <div class="w--full value value--small lg:value--large" data-value-fit="true" data-value-fit-max-height="105">
         <span>{{ headline | default: 'Unable to confirm.' }}</span>
       </div>
-      <div class="description description--small lg:description--large">
+      <div class="description description--base lg:description--large">
         <span>{{ subheadline | default: 'Status check unavailable.' }}</span>
       </div>
     </div>
